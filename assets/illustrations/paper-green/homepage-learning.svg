@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="460" viewBox="0 0 600 460" fill="none" role="img" aria-labelledby="learning-title learning-desc">
+  <title id="learning-title">English opens a world of possibilities</title>
+  <desc id="learning-desc">An open book connects three ways to learn: a Hello speech bubble for conversations, interlocking We learn English tiles for grammar, and curious and discover word cards for vocabulary.</desc>
+  <defs>
+    <filter id="soft-shadow" x="-25%" y="-25%" width="150%" height="165%" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0" dy="8" result="offset"/>
+      <feFlood flood-color="#0D2D25" flood-opacity=".2" result="shadow-color"/>
+      <feComposite in="shadow-color" in2="offset" operator="in" result="shadow"/>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Small, quiet marks keep the composition airy on a dark hero. -->
+  <g stroke="#DCEFE2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M76 205c-8 1-15 6-17 14M477 64c8 0 14 5 15 13M529 250c11 3 17 11 17 22" opacity=".65"/>
+    <path d="M243 66v13m-6.5-6.5h13M514 375v13m-6.5-6.5h13"/>
+  </g>
+  <g fill="#F2CA69">
+    <circle cx="115" cy="248" r="4"/>
+    <circle cx="457" cy="406" r="4"/>
+    <path d="m532 98 3.5 10.5L546 112l-10.5 3.5L532 126l-3.5-10.5L518 112l10.5-3.5Z"/>
+  </g>
+
+  <!-- Conversation: one warm, inviting greeting. -->
+  <g transform="rotate(-7 157 119)" filter="url(#soft-shadow)">
+    <path d="M88 67h132c14 0 25 11 25 25v50c0 14-11 25-25 25h-55l-30 24 5-24H88c-14 0-25-11-25-25V92c0-14 11-25 25-25Z" fill="#DCEFE2" stroke="#153F35" stroke-width="3" stroke-linejoin="round"/>
+    <text x="154" y="132" text-anchor="middle" fill="#153F35" font-family="Open Sans, Arial, sans-serif" font-size="34" font-weight="700">Hello!</text>
+    <path d="M82 91c3-4 6-6 11-6" stroke="#FAF8F4" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Grammar: a sentence made of three interlocking pieces. -->
+  <g transform="rotate(5 404 153)" stroke="#153F35" stroke-width="3" stroke-linejoin="round" filter="url(#soft-shadow)">
+    <path d="M280 122h57v16c9-7 20-2 20 8s-11 15-20 8v25h-57c-8 0-14-6-14-14v-29c0-8 6-14 14-14Z" fill="#E8DFF6"/>
+    <path d="M337 122h83v16c9-7 20-2 20 8s-11 15-20 8v25h-83v-25c9 7 20 2 20-8s-11-15-20-8Z" fill="#F2CA69"/>
+    <path d="M420 122h112c8 0 14 6 14 14v29c0 8-6 14-14 14H420v-25c9 7 20 2 20-8s-11-15-20-8Z" fill="#FBE2CE"/>
+    <g fill="#153F35" stroke="none" font-family="Open Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">
+      <text x="303" y="158">We</text>
+      <text x="387" y="158">learn</text>
+      <text x="489" y="158">English</text>
+    </g>
+  </g>
+
+  <!-- The book is the common foundation for all three learning paths. -->
+  <g stroke="#153F35" stroke-width="3" stroke-linejoin="round" filter="url(#soft-shadow)">
+    <path d="M144 226c51-20 102-19 154 6 52-25 103-26 154-6l6 136c-54-17-105-14-160 8-55-22-106-25-160-8Z" fill="#DCEFE2"/>
+    <path d="M298 226c-45-27-95-31-146-13v137c47-16 96-12 146 14Z" fill="#FAF8F4"/>
+    <path d="M298 226c45-27 95-31 146-13v137c-47-16-96-12-146 14Z" fill="#FAF8F4"/>
+    <path d="M298 228v134" stroke-width="2"/>
+    <path d="M321 216c9-3 18-5 28-6v63l-14-9-14 11Z" fill="#E8DFF6" stroke-width="2.5"/>
+    <g stroke="#7C9D8A" stroke-width="3.5" stroke-linecap="round">
+      <path d="M177 245c27-3 57 0 89 11M177 263c28-2 55 2 80 10M177 281c27-1 54 3 77 11M177 299c18 0 35 3 51 7"/>
+      <path d="M371 242c16-2 32-2 47 0M367 260c17-2 34-2 51 0M330 285c29-8 59-11 88-7M330 303c27-8 54-10 78-8M330 321c19-6 37-9 54-9"/>
+    </g>
+    <path d="M289 363h18" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Vocabulary: useful words, ready to collect and use. -->
+  <g transform="rotate(-11 131 360)" filter="url(#soft-shadow)">
+    <rect x="57" y="311" width="145" height="91" rx="13" fill="#E8DFF6" stroke="#153F35" stroke-width="3"/>
+    <path d="M77 331h21" stroke="#153F35" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+    <text x="130" y="369" text-anchor="middle" fill="#153F35" font-family="Open Sans, Arial, sans-serif" font-size="25" font-weight="700">curious</text>
+  </g>
+  <g transform="rotate(8 453 354)" filter="url(#soft-shadow)">
+    <rect x="379" y="312" width="156" height="91" rx="13" fill="#FBE2CE" stroke="#153F35" stroke-width="3"/>
+    <path d="M398 331h21" stroke="#153F35" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+    <text x="457" y="370" text-anchor="middle" fill="#153F35" font-family="Open Sans, Arial, sans-serif" font-size="25" font-weight="700">discover</text>
+  </g>
+
+  <path d="m287 402 3.5 10.5L301 416l-10.5 3.5L287 430l-3.5-10.5L273 416l10.5-3.5Z" fill="#F2CA69"/>
+</svg>

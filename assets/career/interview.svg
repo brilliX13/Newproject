@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 228" role="img" aria-labelledby="title">
+<title id="title">Two professionals in a job interview</title>
+<path fill="#e7f0e8" d="M0 0h420v228H0z"/>
+<path fill="#d9e9dc" d="M18 179V67a37 37 0 0 1 37-37h57v149zm121 0V17h120v162z"/>
+<g stroke="#b4d2bf" fill="none" stroke-width="2"><path d="M143 95h111m-55-75v157M61 31v148m-40-71h88"/></g>
+<path d="M0 188h420v40H0z" fill="#c7dcd1"/><path d="M0 188h420" stroke="#abc6b8"/>
+<g fill="#417461"><path d="M358 131q-6-31-25-47 21-1 27 24-2-40 10-54 8 20-6 57 17-29 35-33-6 20-35 45z"/><path d="m345 130 5 36h25l7-36" fill="#bb865a"/></g>
+<g stroke-linecap="round" stroke-linejoin="round">
+<!-- interviewer holding a portfolio -->
+<path d="M57 141q-13 0-10 17l5 29h68v-46z" fill="#799b87"/><path d="m57 187-8 32m65-32 10 32" stroke="#456853" stroke-width="6"/>
+<path d="M87 62q-7-24 13-32 20-8 32 11 9 16-1 46l-32 7-15-14z" fill="#293e35"/>
+<path d="M103 66h17l-1 19 11 4-9 22-28-13 10-11z" fill="#af704f"/><path d="M101 45q12 8 25-2l2 16 5 5-5 2q0 13-11 14-14 1-18-19-7-8 2-9z" fill="#c98c67"/>
+<path d="M97 84q-21 3-30 28l-7 47q19 18 60 5l9-53-8-24-11 14z" fill="#30674e"/>
+<path d="m97 84 11 16-4 18 16-31" fill="#f0eacd"/>
+<path d="m81 111-3 23q-1 8 9 10l41 1 1-8-31-9 3-14" fill="#467d60"/>
+<path d="m125 136 10-3 12 2-4 4 5 3-13 3-10-2" fill="#ce9270"/>
+<path d="m122 119 27-9 16 35-25 11z" fill="#e6b761"/><path d="m127 124 17-6m-15 12 18-7" stroke="#806632" stroke-width="2"/>
+<!-- candidate speaking and gesturing -->
+<path d="M279 144h67q13 1 10 13l-7 30h-66z" fill="#709382"/><path d="m286 187-9 32m63-32 11 32" stroke="#456853" stroke-width="6"/>
+<path d="m290 70 17-3 3 20 12 7-15 17-29-15 11-12z" fill="#a86545"/><path d="M279 48q5-14 19-11 17 2 16 20l-7 11q-6 15-20 13-8-1-10-15l-4-3 5-7z" fill="#bc805b"/>
+<path d="M275 50q-7-17 8-20 7-7 17-2 19-2 18 22l-7 18-6-6q5-7 0-9-3-1-6 5l-3-10q-11 5-21 2z" fill="#294237"/>
+<path d="M282 86q13 8 25-2 23 4 32 35l8 39q-29 12-62 0l-15-49z" fill="#e1b45f"/>
+<path d="m283 86 13 7 11-9 6 5-8 13-10-7-8 5z" fill="#f4d38d"/>
+<path d="m292 107-17 22-25-15-7 8 28 24q7 5 14-1l23-26" fill="#cc9c50"/>
+<path d="m252 117-4-8-8-8-3 1 4 9-14-6q-6 0-3 4l11 10 11 5z" fill="#bc805b"/>
+<path d="m327 121 5 23-37 4 1 8 47 1q7 0 7-8l-6-21" fill="#d0a252"/>
+<path d="m299 148-13-1-9 4 2 4 17 1z" fill="#c28763"/>
+</g>
+<path d="m64 164 36 0 35 14-7 42H99l7-26-30-9zm228-2h46q2 21-20 27l-18 2 5 29h-22l-9-42z" fill="#335545"/>
+<path d="M46 154h319v8H46z" fill="#956f4e"/><path d="M65 162h9v66h-9zm270 0h9v66h-9z" fill="#715940"/>
+<path d="m160 151 15-29h42l-13 30z" fill="#698576"/><path d="M157 152h67l-4 2h-65z" fill="#456553"/><circle cx="190" cy="137" r="3" fill="#b8c9ba"/>
+<g transform="translate(155 32)"><rect width="67" height="32" rx="11" fill="#fffdf2"/><path d="m18 29-8 14 19-12" fill="#fffdf2"/><path d="M14 12h36m-36 8h25" stroke="#63846d" stroke-width="3" stroke-linecap="round"/></g>
+</svg>

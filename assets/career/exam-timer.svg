@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216" role="img" aria-labelledby="title">
+<title id="title">Practice test checklist and stopwatch</title>
+<defs>
+ <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#739c8d"/><stop offset="1" stop-color="#396c59"/></linearGradient>
+ <linearGradient id="shell" x2=".7" y2="1"><stop stop-color="#fffef6"/><stop offset="1" stop-color="#e9f0e3"/></linearGradient>
+ <pattern id="grid" width="24" height="14" patternUnits="userSpaceOnUse"><path d="m0 0 24 14m0-14L0 14" fill="none" stroke="#658779" stroke-width=".5"/></pattern>
+</defs>
+<ellipse cx="182" cy="166" rx="149" ry="44" fill="url(#grid)" opacity=".32"/>
+<path d="m69 136 91 45q6 3 12 0l85-41q5-2 0-5l-87-45z" fill="#648c79" opacity=".22"/>
+<g stroke-linejoin="round">
+ <path d="m64 129 2 10q1 3 5 5l95 44q4 2 8 0l94-50q4-3 4-7v-7l-103 45z" fill="#215240"/>
+ <path d="m66 126 92-49q5-3 10-1l100 46q7 3 1 7l-94 50q-5 3-10 1l-99-46q-6-3 0-8z" fill="url(#edge)" stroke="#275a46"/>
+ <path d="m78 128 81-43 98 45-84 43z" fill="url(#shell)"/>
+ <path d="m133 94 18-10 37 17-19 10z" fill="#234b3d"/><path d="m141 91 8-4 26 12-8 4z" fill="#dce7da"/>
+ <g transform="matrix(.94 .44 -.73 .4 155 93)">
+ <rect x="1" y="22" width="14" height="14" rx="2" fill="#dbe8d5" stroke="#44725b" stroke-width="2"/><path d="m3 28 4 4 8-10" fill="none" stroke="#2a694e" stroke-width="3"/>
+ <rect x="1" y="47" width="14" height="14" rx="2" fill="#dbe8d5" stroke="#44725b" stroke-width="2"/><path d="m3 53 4 4 8-10" fill="none" stroke="#2a694e" stroke-width="3"/>
+ <rect x="1" y="72" width="14" height="14" rx="2" fill="#f7f8ed" stroke="#7a9985" stroke-width="2"/>
+ <path d="M25 27h53m-53 5h34m-34 20h51m-51 5h39m-39 20h48m-48 5h29" fill="none" stroke="#779282" stroke-width="3" stroke-linecap="round"/>
+ </g>
+</g>
+<g transform="rotate(10 242 83)">
+ <path d="M239 39v-9h12v11" fill="#365947"/><rect x="234" y="24" width="22" height="9" rx="3" fill="#cba35b"/>
+ <circle cx="249" cy="86" r="47" fill="#2d5343"/><circle cx="242" cy="84" r="47" fill="#a4baa3" stroke="#345645" stroke-width="2"/><circle cx="242" cy="84" r="38" fill="#f8f5de"/>
+ <path d="M242 47a37 37 0 0 1 35 48" fill="none" stroke="#e2b659" stroke-width="6"/>
+ <path d="M242 52v5m32 27h-5m-27 32v-5m-33-27h5" stroke="#456b52" stroke-width="2.8" stroke-linecap="round"/><path d="m242 84 15-22m-15 22-12 5" stroke="#31553e" stroke-width="3.8" stroke-linecap="round"/><circle cx="242" cy="84" r="4.4" fill="#355b46"/>
+</g></svg>
