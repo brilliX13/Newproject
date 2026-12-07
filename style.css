@@ -1465,3 +1465,4 @@ dialog{background:#142d33;border-color:#53716a;box-shadow:0 20px 90px #0008}dial
 .conversation-help-title { font-family: var(--ml); }
 .panel.progress-section { margin: 0; }
 .text-link.reset-conversations { color: var(--danger); margin-top: 20px; }
+img[src*="brilliX-emblem"] { display: none; }
